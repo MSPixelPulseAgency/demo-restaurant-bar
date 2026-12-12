@@ -17,7 +17,7 @@ Act as a web performance and technical SEO reviewer.
 - Preserve semantic section hierarchy.
 - Add final Restaurant structured data only when real business details are known.
 - Keep alt text descriptive/contextual.
-- Do not index fake client facts as production truth.
+- Do not index fake client facts as production truth. The demo is public but not indexed: `vercel.json` sends `X-Robots-Tag: noindex, follow`, the robots meta tag matches, `robots.txt` allows crawling and there is no sitemap.
 
 ## Current deployment/cache model
 - GitHub `main` deploys to Vercel automatically.
