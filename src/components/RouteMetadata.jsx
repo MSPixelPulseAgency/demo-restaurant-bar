@@ -40,7 +40,8 @@ export default function RouteMetadata() {
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.appendChild(canonical) }
     canonical.href = url
     meta('name', 'description', description)
-    meta('name', 'robots', route ? 'index, follow' : 'noindex, follow')
+    // Demo website: public for prospects, never indexed (see vercel.json).
+    meta('name', 'robots', 'noindex, follow')
     meta('property', 'og:title', title)
     meta('property', 'og:description', description)
     meta('property', 'og:type', 'website')

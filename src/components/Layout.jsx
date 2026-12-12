@@ -91,7 +91,7 @@ function Footer() {
         <div><p className="footer-label">Visit</p><p>{site.address}</p><a href={`tel:${site.phone.replace(/[^0-9+]/g, '')}`}>{site.phone}</a><br/><a href={`mailto:${site.email}`}>{site.email}</a></div>
         <div><p className="footer-label">Follow</p><div className="socials social-icon-row">{socials.map(([label, Icon]) => <a key={label} href="#" className="social-icon" aria-label={`${label} demo link`} title={label}><Icon aria-hidden="true" /></a>)}</div><Link to="/booking" className="text-link">Make a reservation →</Link></div>
       </div>
-      <div className="shell footer-bottom"><span>© {new Date().getFullYear()} {site.name}. Demo website.</span><span>Designed by MSPixelPulse</span></div>
+      <div className="shell footer-bottom"><span>© {new Date().getFullYear()} {site.name}. Demo website.</span><span>Designed by <a style={{ color: 'inherit', textDecoration: 'underline' }} href="https://mspixelpulse.com/projects/aurelia-restaurant-bar">MSPixelPulse</a> · <a style={{ color: 'inherit', textDecoration: 'underline' }} href="https://mspixelpulse.com/free-website-demo?industry=restaurant&utm_source=demo&utm_medium=referral&utm_campaign=bar-demo">Request a free website demo</a></span></div>
     </footer>
   )
 }

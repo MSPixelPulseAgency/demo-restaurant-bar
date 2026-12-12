@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://bar.mspixelpulse.com/sitemap.xml
