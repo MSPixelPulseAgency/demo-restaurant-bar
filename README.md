@@ -82,7 +82,7 @@ Created by MSPixelPulse.
 
 ## Website and demo management
 
-- **Live Website:** [https://restaurant.mspixelpulse.com](https://restaurant.mspixelpulse.com)
+- **Live Website:** [https://bar.mspixelpulse.com](https://bar.mspixelpulse.com)
 - **Original Vercel URL (fallback):** [https://aurelia-restaurant-bar.vercel.app](https://aurelia-restaurant-bar.vercel.app)
 - **MSPixelPulse Projects:** [MSPixelPulse Projects](https://mspixelpulse.com/projects)
 - **Aurelion Demo Library:** [Private Demo Management — Owner Access Required](https://mahakpatel.com/play/ai?view=demo-library)
