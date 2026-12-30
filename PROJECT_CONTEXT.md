@@ -4,7 +4,7 @@
 Premium restaurant + bar website demo for MSPixelPulse.
 
 Repository: `MSPixelPulseAgency/demo-restaurant-bar`
-Live: https://aurelia-restaurant-bar.vercel.app
+Live: https://bar.mspixelpulse.com
 
 ## Client brief
 Requested pages: Home, About Us, Menu, Banquet Facility, Gallery, Catering, Contact, Visiting Hours, Online Booking and Menu Kit. Blog was also added during the demo build. No shopping cart is required.
