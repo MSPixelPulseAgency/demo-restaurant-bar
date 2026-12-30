@@ -3,7 +3,7 @@
 Premium responsive restaurant + bar website concept built with React and Vite.
 
 ## Live demo
-https://aurelia-restaurant-bar.vercel.app
+https://bar.mspixelpulse.com
 
 ## Included pages
 - Home
